@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Завдання 1 */
+.log-box {
+  margin-top: 12px;
+  padding: 10px;
+  background: #1e293b;
+  color: #38bdf8;
+  border-radius: 6px;
+  font-family: monospace;
+  min-height: 40px;
+}
+
+/* Завдання 2 */
+.animation-stage {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 140px;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+}
+
+.box {
+  width: 50px;
+  height: 50px;
+  background-color: #3b82f6;
+  border-radius: 8px;
+  transition: all 0.5s ease;
+}
+
+/* Завдання 3 */
+.game-info {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.game-area {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  margin-top: 12px;
+  background-color: #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  user-select: none;
+}
+
+.target {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background-color: #ef4444;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Завдання 4 */
+.timer-controls {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="number"] {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 200px;
+}
+
+.status-text {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #0f172a;
+}

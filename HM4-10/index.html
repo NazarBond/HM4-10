@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HM4-10 — Таймери та анімація</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Домашнє завдання HM4-10</h1>
+
+    <!-- Завдання 1 -->
+    <section class="card">
+      <h2>Завдання 1: Таймер інтервалу</h2>
+      <p>Повідомлення виводяться в консоль (F12) та у блок нижче:</p>
+      <button id="start-task1">Запустити таймер (5 сек)</button>
+      <div id="task1-log" class="log-box">Очікування запуску...</div>
+    </section>
+
+    <!-- Завдання 2 -->
+    <section class="card">
+      <h2>Завдання 2: Анімація елементів</h2>
+      <div class="animation-stage">
+        <div class="box box-1"></div>
+        <div class="box box-2"></div>
+        <div class="box box-3"></div>
+      </div>
+    </section>
+
+    <!-- Завдання 3 -->
+    <section class="card">
+      <h2>Завдання 3: Інтерактивна гра</h2>
+      <div class="game-info">
+        <span>Час: <strong id="game-time">10</strong> с</span>
+        <span>Очки: <strong id="game-score">0</strong></span>
+        <span>Всього кліків: <strong id="game-clicks">0</strong></span>
+      </div>
+      <button id="start-game-btn">Почати гру (10 сек)</button>
+      <div id="game-area" class="game-area">
+        <div id="target" class="target hidden">Тисни!</div>
+      </div>
+    </section>
+
+    <!-- Завдання 4 -->
+    <section class="card">
+      <h2>Завдання 4: Контроль часу</h2>
+      <div class="timer-controls">
+        <input
+          type="number"
+          id="seconds-input"
+          min="1"
+          placeholder="Введіть секунди..."
+        />
+        <button id="start-custom-timer">Встановити таймер</button>
+      </div>
+      <p id="task4-output" class="status-text"></p>
+    </section>
+  </div>
+
+  <script type="module" src="./js/task-1.js"></script>
+  <script type="module" src="./js/task-2.js"></script>
+  <script type="module" src="./js/task-3.js"></script>
+  <script type="module" src="./js/task-4.js"></script>
+</body>
+</html>
